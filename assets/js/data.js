@@ -106,58 +106,6 @@ window.HUB = {
       "status": "Ejemplo por confirmar"
     },
     {
-      "id": "bib-plantilla-html",
-      "title": "Plantilla de página de aterrizaje",
-      "category": "recursos",
-      "subcategory": "Plantillas",
-      "date": "2026-06-11",
-      "tags": [
-        "html",
-        "landing",
-        "plantilla"
-      ],
-      "description": "Landing page de una sola columna lista para personalizar.",
-      "type": "html",
-      "file": "biblioteca/landing-plantilla.html",
-      "featured": true,
-      "reviewed": "2026-10-16"
-    },
-    {
-      "id": "proj-blog",
-      "title": "Blog técnico personal",
-      "category": "recursos",
-      "subcategory": "Ejemplos",
-      "date": "2026-05-20",
-      "tags": [
-        "blog",
-        "escritura"
-      ],
-      "description": "Ejemplo del catálogo inicial; no confirma una meta, un curso o un proyecto personal vigente.",
-      "type": "md",
-      "file": "proyectos/blog-tecnico.md",
-      "reviewed": "2026-10-16",
-      "status": "Ejemplo por confirmar",
-      "featured": false
-    },
-    {
-      "id": "fin-metas-2026",
-      "title": "Metas financieras 2026",
-      "category": "recursos",
-      "subcategory": "Ejemplos",
-      "date": "2026-06-01",
-      "tags": [
-        "metas",
-        "ahorro",
-        "2026"
-      ],
-      "description": "Ejemplo del catálogo inicial; no confirma una meta, un curso o un proyecto personal vigente.",
-      "type": "md",
-      "file": "finanzas/metas-2026.md",
-      "featured": false,
-      "reviewed": "2026-10-16",
-      "status": "Ejemplo por confirmar"
-    },
-    {
       "id": "apr-prompt-supervisor-andamios",
       "title": "Estudiar supervisión de andamios",
       "category": "prompts",
