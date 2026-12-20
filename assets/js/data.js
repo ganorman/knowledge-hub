@@ -158,41 +158,6 @@ window.HUB = {
       "status": "Ejemplo por confirmar"
     },
     {
-      "id": "apr-curso-js",
-      "title": "Curso: JavaScript moderno",
-      "category": "recursos",
-      "subcategory": "Ejemplos",
-      "date": "2026-06-09",
-      "tags": [
-        "javascript",
-        "frontend",
-        "curso"
-      ],
-      "description": "Ejemplo del catálogo inicial; no confirma una meta, un curso o un proyecto personal vigente.",
-      "type": "md",
-      "file": "aprendizaje/curso-javascript.md",
-      "reviewed": "2026-10-16",
-      "status": "Ejemplo por confirmar",
-      "featured": false
-    },
-    {
-      "id": "apr-notas-ux",
-      "title": "Notas de principios UX",
-      "category": "recursos",
-      "subcategory": "Notas",
-      "date": "2026-06-13",
-      "tags": [
-        "ux",
-        "diseño",
-        "notas"
-      ],
-      "description": "Apuntes sobre jerarquía visual, espaciado y carga cognitiva.",
-      "type": "md",
-      "file": "aprendizaje/notas-ux.md",
-      "featured": true,
-      "reviewed": "2026-10-16"
-    },
-    {
       "id": "apr-prompt-supervisor-andamios",
       "title": "Estudiar supervisión de andamios",
       "category": "prompts",
