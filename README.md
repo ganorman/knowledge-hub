@@ -4,7 +4,7 @@ Biblioteca pública, estática y sin servicios externos de ejecución. Cuatro co
 
 ## Consultar
 
-Abre index.html o inicia `node tools/preview.cjs` y visita http://127.0.0.1:8765. La vista previa solo sirve los archivos del catálogo y los recursos necesarios para la aplicación.
+Abre index.html en el navegador.
 
 - Búsqueda por título, etiquetas y texto completo, con o sin acentos.
 - Markdown legible dentro del hub; copia por bloque o documento completo.
@@ -17,7 +17,7 @@ Abre index.html o inicia `node tools/preview.cjs` y visita http://127.0.0.1:8765
 1. Comprueba que el documento sea apto para publicación y conserve su fuente.
 2. Guarda el documento en su carpeta. No copies archivos privados ni exportaciones del segundo cerebro al repositorio.
 3. Añade o actualiza la ficha en assets/js/data.js: id estable, título, categoría, subcategoría, fecha, etiquetas, descripción, tipo y archivo.
-4. Ejecuta `node tools/build-content.cjs`. Verifica archivos, categorías e identificadores y regenera assets/js/content.js para el lector y la búsqueda. No edites ese archivo generado directamente.
+4. Añade el texto del documento (tipo md) a assets/js/content.js bajo su mismo id, para el lector y la búsqueda. Los scripts de generación se eliminaron el 2026-12-20; el historial de git los conserva.
 5. Revisa la vista previa, teclado y pantalla pequeña. Publica únicamente los cambios revisados y autorizados.
 
 El lector admite encabezados, párrafos, listas simples, tablas, citas, enlaces HTTP(S) y bloques de código. No ejecuta HTML dentro de notas y no es un procesador Markdown completo. HTML se abre como archivo independiente.
