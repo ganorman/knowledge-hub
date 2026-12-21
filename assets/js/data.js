@@ -50,25 +50,6 @@ window.HUB = {
   ],
   "DOCS": [
     {
-      "id": "prompt-infografia-explosion",
-      "title": "Infografía de vista explosionada premium (cualquier objeto)",
-      "category": "prompts",
-      "subcategory": "Imágenes",
-      "date": "2026-07-27",
-      "tags": [
-        "infografía",
-        "vista-explosionada",
-        "imagen",
-        "render",
-        "diseño-técnico"
-      ],
-      "description": "Guía visual para descomponer un objeto con datos respaldados. La imagen final requiere revisión técnica.",
-      "type": "md",
-      "file": "prompts/prompt infografia explosion.md",
-      "featured": true,
-      "reviewed": "2026-10-16"
-    },
-    {
       "id": "prompt-notebooklm-dominar-tema",
       "title": "Prompts NotebookLM — para dominar un tema completo",
       "category": "prompts",
